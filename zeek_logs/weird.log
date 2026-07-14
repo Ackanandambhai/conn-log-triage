@@ -1,0 +1,27 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-03-03-08-53-30
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1772308523.339645	CX3LMF2Mr4zkvP4qL5	10.2.28.88	59996	10.2.28.2	62068	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1772308531.373629	CtCZEf4NIVYwEJsET9	10.2.28.88	56631	23.205.110.142	443	window_recision	-	F	zeek	-
+1772308586.178111	CaX9TT25wAx3j3BxKh	10.2.28.88	57770	23.192.223.17	443	window_recision	-	F	zeek	-
+1772308604.292169	CCMKE433P8COah6w9f	10.2.28.88	52374	23.205.110.145	443	window_recision	-	F	zeek	-
+1772309248.515604	CeyYRr25x6GuxZdjn5	10.2.28.88	59352	10.2.28.2	49671	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1772309876.472899	CRGDAK2bxzrJ3at3q9	10.2.28.88	61382	23.218.232.156	443	window_recision	-	F	zeek	-
+1772309877.283312	CbwQ7w3Uu1dfzZVJWf	10.2.28.88	53659	23.192.223.16	443	window_recision	-	F	zeek	-
+1772309880.713837	CIxxue3bshvWpMmYC8	10.2.28.88	54523	10.2.28.2	49671	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1772313478.125407	CXHQffxz2a0JYpxvc	10.2.28.88	56314	23.64.115.206	443	window_recision	-	F	zeek	-
+1772313479.064303	Ck131P1ZwUg16Lv7G5	10.2.28.88	55825	23.192.223.16	443	window_recision	-	F	zeek	-
+1772313482.049998	C1DOCG3vDLCP7xTvDc	10.2.28.88	65336	10.2.28.2	49671	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1772313923.461691	CXGpzX3C20q2yje6Il	10.2.28.88	54899	10.2.28.2	62068	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1772314567.517458	CD0MRf1Z7SUkbclSXi	10.2.28.88	51912	45.131.214.85	443	HTTP_excessive_pipelining	-	F	zeek	-
+1772317092.309996	CRfxw53zfOGESaPAPh	10.2.28.88	60054	10.2.28.2	49671	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1772319324.849298	CRRsZr4B7MwCzdNTy3	10.2.28.88	57273	10.2.28.2	62068	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1772320580.942695	CD0MRf1Z7SUkbclSXi	10.2.28.88	51912	45.131.214.85	443	HTTP_excessive_pipelining	-	F	zeek	-
+1772320702.308619	CE0zEZT2rkfuSWila	10.2.28.88	63890	10.2.28.2	49671	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+1772321848.114244	Cavg5N26aJONFLzzBb	10.2.28.88	52557	10.2.28.2	49671	netlogon_dce_rpc_auth_type	68	F	zeek	DCE_RPC
+#close	2026-03-03-08-53-30

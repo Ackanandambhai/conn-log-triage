@@ -1,0 +1,39 @@
+Network Security Analysis Report
+=================================
+
+Generated: 2026-03-05 08:32:30.023021
+
+Total Connections: 848
+Long Connections (>1 hour): 5
+
+Top Port Scanners
+    src_ip  unique_ports
+10.2.28.88            17
+ 10.2.28.2             2
+   0.0.0.0             1
+
+Top IP Scanners
+    src_ip  unique_ips
+10.2.28.88         101
+   0.0.0.0           1
+ 10.2.28.2           1
+
+Top Traffic Sources
+    src_ip  connection_count
+10.2.28.88               845
+ 10.2.28.2                 2
+   0.0.0.0                 1
+
+Longest Connections
+               ts                uid  id.orig_h id.orig_p      id.resp_h  id.resp_p proto        service     duration orig_bytes resp_bytes conn_state local_orig local_resp missed_bytes       history orig_pkts orig_ip_bytes resp_pkts resp_ip_bytes tunnel_parents ip_proto  long_connection
+1772308551.373340 CD0MRf1Z7SUkbclSXi 10.2.28.88     51912  45.131.214.85        443   tcp           http 15637.360059      61523        532         S1          T          F            0       ShADdaT       276         74663       274         11612              -        6             True
+1772308523.293024 CSBQWq1fcVitJi52N7 10.2.28.88     59991      10.2.28.2        445   tcp gssapi,smb,krb 15581.561438       9622      10073         S1          T          T            0   ShADdaTttTt       259         21596       226         19902              -        6             True
+1772308512.920486 CmfIK61i3RLDL7UKq6 10.2.28.88     59984 104.208.203.89        443   tcp            ssl  8454.837935       3423       8132       RSTO          T          F            0     ShADdaTTR        69          6234        53         10612              -        6             True
+1772316968.412005 CgndSs1EzFDBSo3vN7 10.2.28.88     58020 104.208.203.89        443   tcp            ssl  7206.662034       3224       7794         S1          T          F            0      ShADdaTT        50          5262        47          9998              -        6             True
+1772308632.089430 CNyqhw2uhF6rUl9VW1 10.2.28.88     52375 104.208.203.89        443   tcp            ssl  4628.418817       2868       7315         SF          T          F            0 ShADdaTTFRfRR        43          4617        40          9131              -        6             True
+1772320021.083361 CDaglY2BEyEQklioDc 10.2.28.88     63883      10.2.28.2        445   tcp gssapi,smb,krb   611.382151      19454      17694       RSTO          T          T            0    ShADdaTtTR       112         24013       102         22018              -        6            False
+1772314260.694443 CQJ2AW3SCJGyNXSmVc 10.2.28.88     54907      10.2.28.2        445   tcp gssapi,smb,krb   611.341819      19454      17694       RSTO          T          T            0    ShADdaTtTR       110         23920       100         21925              -        6            False
+1772308604.208723  C690KeGP14kc0whd3 10.2.28.88     54619  150.171.28.11        443   tcp            ssl   156.330893       4085       7522       RSTR          T          F            0      ShADadTr        21          4939        24          8518              -        6            False
+1772309941.103829  CtYSKj1pJDl1sWJlb 10.2.28.88     54536  23.204.150.28         80   tcp           http   151.710738        244        726         SF          T          F            0      ShADadFf         6           496         4           898              -        6            False
+1772315352.297611 Cc6nbg1qfcXnoygEz9 10.2.28.88     54928  52.123.250.27        443   tcp            ssl   147.707888       1627       5730         SF          T          F            0      ShADdaFf        11          2079         8          6062              -        6            False
+
